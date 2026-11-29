@@ -1,0 +1,21 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+
+# Generated data & artifacts (keep folder structure via .gitkeep if needed)
+data/processed/*.db
+data/processed/*.duckdb
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/

@@ -1,0 +1,9 @@
+sku,product_name,category,current_stock,lead_time_days,forecast_lead_time_units,safety_stock_units,reorder_point,forecast_30d_units,days_of_supply_fc,recommended_order_qty,est_restock_cost_usd,status
+SKU-102,House Espresso Blend 500g,Coffee Beans,95,5,93.1,20,114,502.8,5.7,428,4922.0,REORDER NOW
+SKU-103,Ceremonial Matcha 100g,Tea & Matcha,85,7,84.4,19,104,344.1,7.4,279,2455.2,REORDER NOW
+SKU-105,Pour-Over Dripper V60,Brewing Gear,55,10,50.8,13,64,150.7,10.9,109,1417.0,REORDER NOW
+SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,70,7,68.0,17,86,279.4,7.5,227,1135.0,REORDER NOW
+SKU-101,Arabica Single Origin 250g,Coffee Beans,140,5,115.6,22,138,629.4,6.7,512,3686.4,HEALTHY
+SKU-107,Oat Milk Barista 1L,Pantry,160,3,117.5,20,138,984.1,4.9,845,2028.0,HEALTHY
+SKU-106,Paper Coffee Filter 100pk,Brewing Gear,180,4,119.9,21,141,781.1,6.9,623,1370.6,HEALTHY
+SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,90,4,51.3,16,68,335.5,8.0,262,1179.0,HEALTHY

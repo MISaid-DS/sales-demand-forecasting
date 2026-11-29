@@ -1,0 +1,15 @@
+Metric,Count,Notes
+Files Processed,3,Raw Excel/CSV sources consolidated
+Raw Transaction Rows,29931,Total rows ingested before cleaning
+Header Banner Rows Skipped,3,Title/blank metadata rows auto-skipped
+Duplicate Rows Removed,730,Exact & duplicate order-line records removed
+Non-ISO Dates Standardized,1453,"Converted DD/MM/YYYY, text, dot dates to ISO"
+Currency Strings Repaired,1138,"Cleaned '$', 'USD', comma-decimal strings"
+SKU/Category Standardized,881,"Trimmed whitespace, fixed casing/typos via catalog"
+Missing Prices Imputed,582,Imputed from catalog base_price * (1 - discount)
+Customer Returns Separated,345,Negative quantity rows isolated to returns log
+Quarantined: Missing Date,115,Rows with null/unparseable order date
+Quarantined: Missing Quantity,230,Rows with null/unparseable quantity
+Quarantined: Extreme Outliers,41,Corrupted volume typos (e.g. qty > max_valid_qty)
+Quarantined: Invalid Price,0,Rows with <= 0 or unrecoverable unit price
+Final Clean Sales Rows,28470,Validated positive sales ready for SQL & ML

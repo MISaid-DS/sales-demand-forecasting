@@ -1,0 +1,346 @@
+order_id,order_date,channel,sku,product_name,category,quantity,unit_price,discount_pct,base_price,unit_cost,price_was_imputed,refund_amount
+ORD-108131,2024-07-29,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-118685,2025-04-19,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-118100,2025-04-04,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-103226,2024-03-26,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-126888,2025-11-08,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-123670,2025-08-21,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-127903,2025-12-02,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-113474,2024-12-08,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-121572,2025-06-29,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-106127,2024-06-08,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-119833,2025-05-17,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-111705,2024-10-27,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-124751,2025-09-17,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-128163,2025-12-08,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-108640,2024-08-11,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,22.4,0.2,28.0,13.0,False,22.4
+ORD-117722,2025-03-26,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-122291,2025-07-17,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-118102,2025-04-04,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-117114,2025-03-10,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-109483,2024-09-01,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-116130,2025-02-12,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-114319,2024-12-28,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-115236,2025-01-20,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-106403,2024-06-15,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-102681,2024-03-12,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-104707,2024-05-02,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-126709,2025-11-04,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-115980,2025-02-08,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-101889,2024-02-21,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-108298,2024-08-02,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-128348,2025-12-12,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,10.8,0.1,12.0,5.0,False,21.6
+ORD-120277,2025-05-28,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-117528,2025-03-21,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-120485,2025-06-02,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-107282,2024-07-07,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,14.4,0.2,18.0,8.8,False,14.4
+ORD-111913,2024-11-01,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-104822,2024-05-05,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-110998,2024-10-09,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-106398,2024-06-15,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-105702,2024-05-28,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-128123,2025-12-07,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-101781,2024-02-18,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-104933,2024-05-08,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-103689,2024-04-06,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-116317,2025-02-17,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-114367,2024-12-29,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,15.3,0.15,18.0,8.8,False,30.6
+ORD-125444,2025-10-04,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-115266,2025-01-21,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-119925,2025-05-19,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-112406,2024-11-12,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,10.35,0.1,11.5,4.5,False,20.7
+ORD-127555,2025-11-24,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-122480,2025-07-22,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-105331,2024-05-18,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,True,18.0
+ORD-105547,2024-05-24,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-107124,2024-07-03,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-111429,2024-10-20,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-112742,2024-11-20,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-122334,2025-07-18,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-110320,2024-09-22,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-124234,2025-09-04,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-116579,2025-02-25,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-100763,2024-01-21,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-125405,2025-10-03,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,10.35,0.1,11.5,4.5,False,10.35
+ORD-104453,2024-04-26,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-107055,2024-07-01,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-100975,2024-01-27,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-102720,2024-03-13,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-124903,2025-09-21,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-122256,2025-07-16,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-127696,2025-11-27,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,True,11.5
+ORD-122934,2025-08-02,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-119667,2025-05-13,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-100103,2024-01-03,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-100939,2024-01-26,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-128951,2025-12-26,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-116318,2025-02-17,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-129044,2025-12-28,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-118733,2025-04-20,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-121645,2025-07-01,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-115904,2025-02-06,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-112087,2024-11-05,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-113848,2024-12-17,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-118776,2025-04-21,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-103437,2024-03-31,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-108050,2024-07-27,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-102086,2024-02-26,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-100028,2024-01-01,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-119420,2025-05-07,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-122612,2025-07-25,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-107286,2024-07-07,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-124308,2025-09-06,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-101328,2024-02-05,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-104978,2024-05-09,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-103560,2024-04-03,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-117807,2025-03-28,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-104901,2024-05-07,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-127642,2025-11-26,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-101395,2024-02-07,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,14.4,0.2,18.0,8.8,False,28.8
+ORD-107326,2024-07-08,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-103076,2024-03-22,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-122647,2025-07-26,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-116348,2025-02-18,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-109032,2024-08-21,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,9.78,0.15,11.5,4.5,False,19.56
+ORD-103763,2024-04-08,Marketplace,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-120191,2025-05-26,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-100622,2024-01-17,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-125439,2025-10-04,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-128787,2025-12-22,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-122215,2025-07-15,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-108119,2024-07-29,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-105942,2024-06-03,Marketplace,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-105871,2024-06-01,Marketplace,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-127434,2025-11-21,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-100506,2024-01-14,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-121141,2025-06-18,Marketplace,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-125886,2025-10-15,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-114583,2025-01-03,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-117149,2025-03-11,Marketplace,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-127473,2025-11-22,Marketplace,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-128618,2025-12-18,Marketplace,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-109357,2024-08-29,Marketplace,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-106413,2024-06-15,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-115625,2025-01-30,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-109649,2024-09-05,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-114422,2024-12-30,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-126312,2025-10-25,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-112454,2024-11-13,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-116448,2025-02-21,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-123538,2025-08-17,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-107981,2024-07-25,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-127365,2025-11-19,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-105920,2024-06-02,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-125910,2025-10-15,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-104306,2024-04-22,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-127067,2025-11-12,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-122796,2025-07-29,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-100293,2024-01-08,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-114871,2025-01-10,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-105160,2024-05-13,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,True,13.0
+ORD-122673,2025-07-26,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-119116,2025-04-29,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,23.8,0.15,28.0,13.0,False,23.8
+ORD-109645,2024-09-05,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-112255,2024-11-08,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-113737,2024-12-14,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,True,13.0
+ORD-122952,2025-08-02,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-112499,2024-11-14,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,10.35,0.1,11.5,4.5,False,10.35
+ORD-116420,2025-02-20,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,14.4,0.2,18.0,8.8,False,28.8
+ORD-100810,2024-01-22,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-106142,2024-06-08,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-103004,2024-03-20,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-117042,2025-03-08,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-120004,2025-05-21,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-112542,2024-11-15,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-100636,2024-01-17,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-108887,2024-08-17,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-123571,2025-08-18,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-109537,2024-09-02,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-104120,2024-04-17,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-121589,2025-06-29,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-118709,2025-04-19,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-104718,2024-05-02,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-118155,2025-04-05,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-105801,2024-05-30,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-110972,2024-10-08,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-122915,2025-08-01,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-116558,2025-02-24,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-111721,2024-10-27,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,True,14.5
+ORD-127834,2025-11-30,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-108268,2024-08-01,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-121303,2025-06-22,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-124249,2025-09-04,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-121664,2025-07-01,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-117876,2025-03-29,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-102493,2024-03-07,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-101513,2024-02-10,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-110653,2024-09-30,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-101579,2024-02-12,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-116028,2025-02-09,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-107823,2024-07-21,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-116179,2025-02-13,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-105679,2024-05-27,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-101406,2024-02-07,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,11.6,0.2,14.5,7.2,False,11.6
+ORD-102391,2024-03-04,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-109680,2024-09-06,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-118110,2025-04-04,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-128098,2025-12-06,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-120806,2025-06-09,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-119161,2025-04-30,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-100142,2024-01-04,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-124523,2025-09-11,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-117048,2025-03-08,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-127619,2025-11-25,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-127178,2025-11-15,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-114674,2025-01-05,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-108061,2024-07-27,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-106808,2024-06-25,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-110303,2024-09-21,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-106285,2024-06-12,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-120884,2025-06-11,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-113855,2024-12-17,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-129106,2025-12-29,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-104511,2024-04-27,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-128805,2025-12-22,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-126505,2025-10-30,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-103450,2024-03-31,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-112064,2024-11-04,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-105231,2024-05-15,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-111446,2024-10-20,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-119798,2025-05-16,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-117582,2025-03-22,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-117427,2025-03-18,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-114717,2025-01-06,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-112168,2024-11-06,Retail POS,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-122501,2025-07-22,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-104836,2024-05-05,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-120292,2025-05-28,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-126394,2025-10-27,Retail POS,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-109237,2024-08-26,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-125455,2025-10-04,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-118948,2025-04-25,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-119597,2025-05-11,Retail POS,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-127972,2025-12-03,Retail POS,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-111641,2024-10-25,Retail POS,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-109133,2024-08-23,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-106850,2024-06-26,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-128764,2025-12-21,Retail POS,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-128179,2025-12-08,Retail POS,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-110925,2024-10-07,Retail POS,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-103668,2024-04-06,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-127415,2025-11-21,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-106422,2024-06-16,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-121166,2025-06-19,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-112589,2024-11-17,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-117367,2025-03-17,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,True,24.0
+ORD-112120,2024-11-06,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-120056,2025-05-23,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-108432,2024-08-06,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-102328,2024-03-03,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-123307,2025-08-12,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,True,23.0
+ORD-126568,2025-11-01,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-126322,2025-10-26,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-125039,2025-09-25,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-128644,2025-12-19,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-116265,2025-02-16,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-122689,2025-07-27,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,11.5,0.0,11.5,4.5,False,23.0
+ORD-122767,2025-07-29,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-117757,2025-03-27,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-123825,2025-08-25,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-107838,2024-07-22,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-102203,2024-02-29,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-122637,2025-07-26,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-102704,2024-03-13,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-110416,2024-09-25,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-111065,2024-10-11,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-124539,2025-09-12,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-127637,2025-11-26,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-120225,2025-05-27,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-119609,2025-05-12,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-113583,2024-12-11,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-120646,2025-06-06,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,10.2,0.15,12.0,5.0,False,20.4
+ORD-127720,2025-11-28,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-111324,2024-10-18,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-116081,2025-02-11,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-111334,2024-10-18,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-117058,2025-03-09,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-104167,2024-04-19,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-105426,2024-05-21,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-110656,2024-10-01,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-108863,2024-08-17,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-113582,2024-12-11,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-111373,2024-10-19,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-128774,2025-12-22,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-117205,2025-03-13,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-123344,2025-08-13,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-108028,2024-07-27,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-124853,2025-09-20,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-108592,2024-08-10,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-110197,2024-09-19,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-102157,2024-02-28,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-100716,2024-01-20,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-121318,2025-06-23,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-103969,2024-04-14,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-125043,2025-09-25,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,True,56.0
+ORD-102935,2024-03-19,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-120356,2025-05-30,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-118518,2025-04-15,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-113166,2024-12-01,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-103627,2024-04-05,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-103622,2024-04-05,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-124085,2025-09-01,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-109378,2024-08-30,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-107880,2024-07-23,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,True,9.6
+ORD-104651,2024-05-01,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-113831,2024-12-17,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-100122,2024-01-04,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-126701,2025-11-04,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-111782,2024-10-29,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-129078,2025-12-29,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-124097,2025-09-01,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-124815,2025-09-19,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-106707,2024-06-23,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-104165,2024-04-19,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-112295,2024-11-10,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,11.6,0.2,14.5,7.2,False,23.2
+ORD-110630,2024-09-30,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-127463,2025-11-22,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-104055,2024-04-16,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-122640,2025-07-26,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-106391,2024-06-15,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-126825,2025-11-07,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-128479,2025-12-15,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,5.52,0.15,6.5,2.2,False,5.52
+ORD-121240,2025-06-21,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-128766,2025-12-22,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-121922,2025-07-08,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-127080,2025-11-13,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-127985,2025-12-04,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-125797,2025-10-13,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-102064,2024-02-26,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-120142,2025-05-25,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,16.2,0.1,18.0,8.8,False,16.2
+ORD-126835,2025-11-07,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-126665,2025-11-03,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-113707,2024-12-14,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-128566,2025-12-17,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-108473,2024-08-07,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-107188,2024-07-05,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-111500,2024-10-22,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-1,4.8,0.0,4.8,2.4,False,4.8
+ORD-117636,2025-03-24,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-2,10.35,0.1,11.5,4.5,False,20.7
+ORD-128567,2025-12-17,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-120945,2025-06-13,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-127757,2025-11-29,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-103391,2024-03-30,Web Store,SKU-107,Oat Milk Barista 1L,Pantry,-2,4.8,0.0,4.8,2.4,False,9.6
+ORD-120819,2025-06-10,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-1,12.0,0.0,12.0,5.0,False,12.0
+ORD-118959,2025-04-26,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-1,14.5,0.0,14.5,7.2,False,14.5
+ORD-106630,2024-06-21,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-1,18.0,0.0,18.0,8.8,False,18.0
+ORD-121955,2025-07-09,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-101848,2024-02-20,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-2,6.5,0.0,6.5,2.2,False,13.0
+ORD-116299,2025-02-17,Web Store,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,-2,12.0,0.0,12.0,5.0,False,24.0
+ORD-124671,2025-09-15,Web Store,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,-1,11.5,0.0,11.5,4.5,False,11.5
+ORD-108827,2024-08-16,Web Store,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,-2,18.0,0.0,18.0,8.8,False,36.0
+ORD-117246,2025-03-14,Web Store,SKU-101,Arabica Single Origin 250g,Coffee Beans,-2,14.5,0.0,14.5,7.2,False,29.0
+ORD-114446,2024-12-31,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-2,28.0,0.0,28.0,13.0,False,56.0
+ORD-100223,2024-01-07,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-2,24.0,0.0,24.0,11.5,False,48.0
+ORD-115729,2025-02-02,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5
+ORD-128642,2025-12-19,Web Store,SKU-102,House Espresso Blend 500g,Coffee Beans,-1,24.0,0.0,24.0,11.5,False,24.0
+ORD-108400,2024-08-05,Web Store,SKU-105,Pour-Over Dripper V60,Brewing Gear,-1,28.0,0.0,28.0,13.0,False,28.0
+ORD-105013,2024-05-10,Web Store,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,-1,6.5,0.0,6.5,2.2,False,6.5

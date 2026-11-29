@@ -1,0 +1,241 @@
+order_date,sku,product_name,category,predicted_units,predicted_revenue
+2026-01-01,SKU-101,Arabica Single Origin 250g,Coffee Beans,24.47,354.82
+2026-01-01,SKU-102,House Espresso Blend 500g,Coffee Beans,19.82,475.68
+2026-01-01,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,13.5,243.0
+2026-01-01,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.81,129.72
+2026-01-01,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.84,163.52
+2026-01-01,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,30.68,199.42
+2026-01-01,SKU-107,Oat Milk Barista 1L,Pantry,37.69,180.91
+2026-01-01,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,12.95,148.92
+2026-01-02,SKU-101,Arabica Single Origin 250g,Coffee Beans,25.18,365.11
+2026-01-02,SKU-102,House Espresso Blend 500g,Coffee Beans,19.9,477.6
+2026-01-02,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,13.72,246.96
+2026-01-02,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,11.2,134.4
+2026-01-02,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.99,167.72
+2026-01-02,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,30.75,199.88
+2026-01-02,SKU-107,Oat Milk Barista 1L,Pantry,39.25,188.4
+2026-01-02,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,13.51,155.36
+2026-01-03,SKU-101,Arabica Single Origin 250g,Coffee Beans,25.38,368.01
+2026-01-03,SKU-102,House Espresso Blend 500g,Coffee Beans,21.24,509.76
+2026-01-03,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,14.34,258.12
+2026-01-03,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,11.53,138.36
+2026-01-03,SKU-105,Pour-Over Dripper V60,Brewing Gear,6.25,175.0
+2026-01-03,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,32.59,211.84
+2026-01-03,SKU-107,Oat Milk Barista 1L,Pantry,40.52,194.5
+2026-01-03,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,13.93,160.2
+2026-01-04,SKU-101,Arabica Single Origin 250g,Coffee Beans,20.63,299.14
+2026-01-04,SKU-102,House Espresso Blend 500g,Coffee Beans,16.38,393.12
+2026-01-04,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,11.13,200.34
+2026-01-04,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.93,107.16
+2026-01-04,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.77,133.56
+2026-01-04,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,25.91,168.42
+2026-01-04,SKU-107,Oat Milk Barista 1L,Pantry,32.73,157.1
+2026-01-04,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.87,125.0
+2026-01-05,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.98,289.71
+2026-01-05,SKU-102,House Espresso Blend 500g,Coffee Beans,15.78,378.72
+2026-01-05,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.61,190.98
+2026-01-05,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.56,102.72
+2026-01-05,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.6,128.8
+2026-01-05,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,25.24,164.06
+2026-01-05,SKU-107,Oat Milk Barista 1L,Pantry,31.35,150.48
+2026-01-05,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.42,119.83
+2026-01-06,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.07,276.52
+2026-01-06,SKU-102,House Espresso Blend 500g,Coffee Beans,15.5,372.0
+2026-01-06,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.52,189.36
+2026-01-06,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.31,99.72
+2026-01-06,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.49,125.72
+2026-01-06,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.25,157.62
+2026-01-06,SKU-107,Oat Milk Barista 1L,Pantry,30.19,144.91
+2026-01-06,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.04,115.46
+2026-01-07,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.11,277.09
+2026-01-07,SKU-102,House Espresso Blend 500g,Coffee Beans,15.68,376.32
+2026-01-07,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.59,190.62
+2026-01-07,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.67,104.04
+2026-01-07,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.52,126.56
+2026-01-07,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,25.13,163.34
+2026-01-07,SKU-107,Oat Milk Barista 1L,Pantry,31.23,149.9
+2026-01-07,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.35,119.02
+2026-01-08,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.64,284.78
+2026-01-08,SKU-102,House Espresso Blend 500g,Coffee Beans,15.76,378.24
+2026-01-08,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.66,191.88
+2026-01-08,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.65,103.8
+2026-01-08,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.62,129.36
+2026-01-08,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.58,159.77
+2026-01-08,SKU-107,Oat Milk Barista 1L,Pantry,31.24,149.95
+2026-01-08,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.43,119.94
+2026-01-09,SKU-101,Arabica Single Origin 250g,Coffee Beans,20.03,290.44
+2026-01-09,SKU-102,House Espresso Blend 500g,Coffee Beans,16.3,391.2
+2026-01-09,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.96,197.28
+2026-01-09,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.9,106.8
+2026-01-09,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.78,133.84
+2026-01-09,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,25.41,165.16
+2026-01-09,SKU-107,Oat Milk Barista 1L,Pantry,32.07,153.94
+2026-01-09,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.72,123.28
+2026-01-10,SKU-101,Arabica Single Origin 250g,Coffee Beans,20.74,300.73
+2026-01-10,SKU-102,House Espresso Blend 500g,Coffee Beans,16.56,397.44
+2026-01-10,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,11.29,203.22
+2026-01-10,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,9.21,110.52
+2026-01-10,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.93,138.04
+2026-01-10,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,26.11,169.72
+2026-01-10,SKU-107,Oat Milk Barista 1L,Pantry,32.89,157.87
+2026-01-10,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,11.07,127.3
+2026-01-11,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.86,287.97
+2026-01-11,SKU-102,House Espresso Blend 500g,Coffee Beans,15.88,381.12
+2026-01-11,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.87,195.66
+2026-01-11,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.81,105.72
+2026-01-11,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.73,132.44
+2026-01-11,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.71,160.62
+2026-01-11,SKU-107,Oat Milk Barista 1L,Pantry,31.0,148.8
+2026-01-11,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.57,121.56
+2026-01-12,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.23,278.83
+2026-01-12,SKU-102,House Espresso Blend 500g,Coffee Beans,15.41,369.84
+2026-01-12,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.52,189.36
+2026-01-12,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.54,102.48
+2026-01-12,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.59,128.52
+2026-01-12,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,23.96,155.74
+2026-01-12,SKU-107,Oat Milk Barista 1L,Pantry,30.11,144.53
+2026-01-12,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.27,118.1
+2026-01-13,SKU-101,Arabica Single Origin 250g,Coffee Beans,18.68,270.86
+2026-01-13,SKU-102,House Espresso Blend 500g,Coffee Beans,14.88,357.12
+2026-01-13,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.15,182.7
+2026-01-13,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.32,99.84
+2026-01-13,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.42,123.76
+2026-01-13,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,23.32,151.58
+2026-01-13,SKU-107,Oat Milk Barista 1L,Pantry,29.41,141.17
+2026-01-13,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,9.92,114.08
+2026-01-14,SKU-101,Arabica Single Origin 250g,Coffee Beans,18.87,273.62
+2026-01-14,SKU-102,House Espresso Blend 500g,Coffee Beans,14.93,358.32
+2026-01-14,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.2,183.6
+2026-01-14,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.3,99.6
+2026-01-14,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.46,124.88
+2026-01-14,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,23.09,150.08
+2026-01-14,SKU-107,Oat Milk Barista 1L,Pantry,29.14,139.87
+2026-01-14,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,9.95,114.42
+2026-01-15,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.48,282.46
+2026-01-15,SKU-102,House Espresso Blend 500g,Coffee Beans,15.43,370.32
+2026-01-15,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.51,189.18
+2026-01-15,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.6,103.2
+2026-01-15,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.6,128.8
+2026-01-15,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.11,156.72
+2026-01-15,SKU-107,Oat Milk Barista 1L,Pantry,30.21,145.01
+2026-01-15,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.28,118.22
+2026-01-16,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.98,289.71
+2026-01-16,SKU-102,House Espresso Blend 500g,Coffee Beans,15.9,381.6
+2026-01-16,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.87,195.66
+2026-01-16,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.83,105.96
+2026-01-16,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.76,133.28
+2026-01-16,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.82,161.33
+2026-01-16,SKU-107,Oat Milk Barista 1L,Pantry,31.38,150.62
+2026-01-16,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.59,121.78
+2026-01-17,SKU-101,Arabica Single Origin 250g,Coffee Beans,20.59,298.56
+2026-01-17,SKU-102,House Espresso Blend 500g,Coffee Beans,16.27,390.48
+2026-01-17,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,11.21,201.78
+2026-01-17,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,9.14,109.68
+2026-01-17,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.93,138.04
+2026-01-17,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,25.52,165.88
+2026-01-17,SKU-107,Oat Milk Barista 1L,Pantry,32.26,154.85
+2026-01-17,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.95,125.92
+2026-01-18,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.76,286.52
+2026-01-18,SKU-102,House Espresso Blend 500g,Coffee Beans,15.76,378.24
+2026-01-18,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.8,194.4
+2026-01-18,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.79,105.48
+2026-01-18,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.73,132.44
+2026-01-18,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.47,159.06
+2026-01-18,SKU-107,Oat Milk Barista 1L,Pantry,30.86,148.13
+2026-01-18,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.52,120.98
+2026-01-19,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.13,277.38
+2026-01-19,SKU-102,House Espresso Blend 500g,Coffee Beans,15.23,365.52
+2026-01-19,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.54,189.72
+2026-01-19,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.57,102.84
+2026-01-19,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.58,128.24
+2026-01-19,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,23.69,153.99
+2026-01-19,SKU-107,Oat Milk Barista 1L,Pantry,29.97,143.86
+2026-01-19,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.27,118.1
+2026-01-20,SKU-101,Arabica Single Origin 250g,Coffee Beans,18.59,269.56
+2026-01-20,SKU-102,House Espresso Blend 500g,Coffee Beans,14.91,357.84
+2026-01-20,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.2,183.6
+2026-01-20,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.31,99.72
+2026-01-20,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.43,124.04
+2026-01-20,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,23.03,149.7
+2026-01-20,SKU-107,Oat Milk Barista 1L,Pantry,29.18,140.06
+2026-01-20,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.0,115.0
+2026-01-21,SKU-101,Arabica Single Origin 250g,Coffee Beans,18.68,270.86
+2026-01-21,SKU-102,House Espresso Blend 500g,Coffee Beans,14.88,357.12
+2026-01-21,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.2,183.6
+2026-01-21,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.25,99.0
+2026-01-21,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.44,124.32
+2026-01-21,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,22.75,147.88
+2026-01-21,SKU-107,Oat Milk Barista 1L,Pantry,29.01,139.25
+2026-01-21,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,9.94,114.31
+2026-01-22,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.3,279.85
+2026-01-22,SKU-102,House Espresso Blend 500g,Coffee Beans,15.37,368.88
+2026-01-22,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.52,189.36
+2026-01-22,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.53,102.36
+2026-01-22,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.6,128.8
+2026-01-22,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,23.67,153.86
+2026-01-22,SKU-107,Oat Milk Barista 1L,Pantry,29.75,142.8
+2026-01-22,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.22,117.53
+2026-01-23,SKU-101,Arabica Single Origin 250g,Coffee Beans,19.86,287.97
+2026-01-23,SKU-102,House Espresso Blend 500g,Coffee Beans,15.71,377.04
+2026-01-23,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,10.79,194.22
+2026-01-23,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,8.78,105.36
+2026-01-23,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.73,132.44
+2026-01-23,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,24.18,157.17
+2026-01-23,SKU-107,Oat Milk Barista 1L,Pantry,30.79,147.79
+2026-01-23,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.53,121.1
+2026-01-24,SKU-101,Arabica Single Origin 250g,Coffee Beans,20.39,295.66
+2026-01-24,SKU-102,House Espresso Blend 500g,Coffee Beans,16.25,390.0
+2026-01-24,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,11.15,200.7
+2026-01-24,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,9.07,108.84
+2026-01-24,SKU-105,Pour-Over Dripper V60,Brewing Gear,4.92,137.76
+2026-01-24,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,25.06,162.89
+2026-01-24,SKU-107,Oat Milk Barista 1L,Pantry,31.7,152.16
+2026-01-24,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,10.89,125.24
+2026-01-25,SKU-101,Arabica Single Origin 250g,Coffee Beans,24.39,353.66
+2026-01-25,SKU-102,House Espresso Blend 500g,Coffee Beans,19.32,463.68
+2026-01-25,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,13.37,240.66
+2026-01-25,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.89,130.68
+2026-01-25,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.99,167.72
+2026-01-25,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,29.77,193.5
+2026-01-25,SKU-107,Oat Milk Barista 1L,Pantry,37.7,180.96
+2026-01-25,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,13.03,149.84
+2026-01-26,SKU-101,Arabica Single Origin 250g,Coffee Beans,23.73,344.08
+2026-01-26,SKU-102,House Espresso Blend 500g,Coffee Beans,18.67,448.08
+2026-01-26,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,12.95,233.1
+2026-01-26,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.58,126.96
+2026-01-26,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.8,162.4
+2026-01-26,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,28.94,188.11
+2026-01-26,SKU-107,Oat Milk Barista 1L,Pantry,36.53,175.34
+2026-01-26,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,12.65,145.48
+2026-01-27,SKU-101,Arabica Single Origin 250g,Coffee Beans,23.04,334.08
+2026-01-27,SKU-102,House Espresso Blend 500g,Coffee Beans,18.27,438.48
+2026-01-27,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,12.64,227.52
+2026-01-27,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.28,123.36
+2026-01-27,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.64,157.92
+2026-01-27,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,28.04,182.26
+2026-01-27,SKU-107,Oat Milk Barista 1L,Pantry,35.41,169.97
+2026-01-27,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,12.32,141.68
+2026-01-28,SKU-101,Arabica Single Origin 250g,Coffee Beans,23.17,335.96
+2026-01-28,SKU-102,House Espresso Blend 500g,Coffee Beans,18.44,442.56
+2026-01-28,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,12.73,229.14
+2026-01-28,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.42,125.04
+2026-01-28,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.68,159.04
+2026-01-28,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,28.43,184.8
+2026-01-28,SKU-107,Oat Milk Barista 1L,Pantry,36.0,172.8
+2026-01-28,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,12.45,143.17
+2026-01-29,SKU-101,Arabica Single Origin 250g,Coffee Beans,23.9,346.55
+2026-01-29,SKU-102,House Espresso Blend 500g,Coffee Beans,18.95,454.8
+2026-01-29,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,13.09,235.62
+2026-01-29,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.68,128.16
+2026-01-29,SKU-105,Pour-Over Dripper V60,Brewing Gear,5.85,163.8
+2026-01-29,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,29.07,188.96
+2026-01-29,SKU-107,Oat Milk Barista 1L,Pantry,36.73,176.3
+2026-01-29,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,12.77,146.85
+2026-01-30,SKU-101,Arabica Single Origin 250g,Coffee Beans,24.58,356.41
+2026-01-30,SKU-102,House Espresso Blend 500g,Coffee Beans,19.46,467.04
+2026-01-30,SKU-103,Ceremonial Matcha 100g,Tea & Matcha,13.45,242.1
+2026-01-30,SKU-104,Chamomile Loose Leaf 150g,Tea & Matcha,10.98,131.76
+2026-01-30,SKU-105,Pour-Over Dripper V60,Brewing Gear,6.02,168.56
+2026-01-30,SKU-106,Paper Coffee Filter 100pk,Brewing Gear,29.85,194.02
+2026-01-30,SKU-107,Oat Milk Barista 1L,Pantry,37.81,181.49
+2026-01-30,SKU-108,Madagascar Vanilla Syrup 750ml,Pantry,13.13,151.0

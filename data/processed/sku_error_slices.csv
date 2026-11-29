@@ -1,0 +1,9 @@
+sku,product_name,actual_units_92d,pred_units_92d,winner_MAE,winner_WAPE_pct,naive_WAPE_pct,wape_improvement_pts,residual_std
+SKU-107,Oat Milk Barista 1L,3971,4002.4,5.684,13.17,23.82,10.65,6.984
+SKU-106,Paper Coffee Filter 100pk,3079,3109.9,5.048,15.08,24.94,9.86,6.158
+SKU-101,Arabica Single Origin 250g,2605,2523.2,4.658,16.45,23.3,6.85,5.861
+SKU-102,House Espresso Blend 500g,2000,2011.2,4.019,18.49,31.2,12.71,5.163
+SKU-103,Ceremonial Matcha 100g,1421,1388.5,3.249,21.04,39.2,18.16,4.29
+SKU-104,Chamomile Loose Leaf 150g,1150,1126.6,2.872,22.98,33.39,10.41,3.698
+SKU-108,Madagascar Vanilla Syrup 750ml,1361,1348.8,3.62,24.47,35.19,10.72,4.582
+SKU-105,Pour-Over Dripper V60,636,618.3,1.933,27.97,39.31,11.34,2.356

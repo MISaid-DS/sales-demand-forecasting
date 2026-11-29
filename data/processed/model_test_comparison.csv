@@ -1,0 +1,6 @@
+Model,Selected_On_Val,Test_MAE,Test_RMSE,Test_WAPE_pct,Test_WAPE_CI95,Test_Bias_pct
+Ridge Log-Target (alpha=1),YES,3.885,5.067,17.63,"[16.54%, 18.72%]",-0.58
+"HistGradientBoosting Poisson (depth=3, lr=0.03)",,4.069,5.372,18.46,"[17.34%, 19.59%]",-1.69
+Ridge Additive (alpha=1),,4.33,5.735,19.65,"[18.55%, 20.87%]",-0.32
+Holt-Winters (Add Trend + Weekly),,5.282,7.207,23.96,"[22.89%, 25.34%]",-12.26
+SeasonalNaive-7 (Baseline),,6.27,8.249,28.45,"[26.80%, 30.10%]",-2.88
